@@ -64,7 +64,7 @@ services:
         - CMD-SHELL
         - nc -z 127.0.0.1 6667
       timeout: 1s
-    image: ghcr.io/ergochat/ergo:v2.19.1
+    image: ghcr.io/ergochat/ergo:v2.19.3
     ports:
       - 127.0.0.1::6667
 
